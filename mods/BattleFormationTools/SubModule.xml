@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="战场编组" />
+  <Id value="BattleFormationTools" />
+  <Version value="v0.1.12" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="Bannerlord.UIExtenderEx" />
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="GroundedCombatMechanics" order="LoadBeforeThis" optional="true" />
+    <DependedModuleMetadata id="RTSCamera.CommandSystem" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="战场编组" />
+      <DLLName value="BattleFormationTools.dll" />
+      <SubModuleClassType value="BattleFormationTools.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

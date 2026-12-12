@@ -1,0 +1,126 @@
+<Prefab>
+  <Window>
+    <Widget Id="BFTDeploymentRoot" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#080B0ED4">
+      <Children>
+        <BrushWidget Id="BFTDeploymentFrame" Brush="Encyclopedia.Frame" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1460" SuggestedHeight="792" HorizontalAlignment="Center" VerticalAlignment="Center">
+          <Children>
+            <Widget Sprite="BlankWhiteSquare_9" Color="#1D2125FF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="9" MarginRight="9" MarginTop="9" MarginBottom="9" />
+            <Widget Sprite="BlankWhiteSquare_9" Color="#282B2DFF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="80" MarginLeft="12" MarginRight="12" MarginTop="12" />
+            <TextWidget Brush="Popup.Button.Text" Brush.FontSize="32" Text="战前编组 / 本场调拨" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="620" SuggestedHeight="44" MarginLeft="37" MarginTop="17" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Left" />
+            <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="可勾选多个兵种，分别调整人数。英雄请在原版布阵界面分配。" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1040" SuggestedHeight="28" MarginLeft="39" MarginTop="59" Brush.FontColor="#CCD3D9FF" Brush.TextHorizontalAlignment="Left" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="126" SuggestedHeight="42" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteClose" HorizontalAlignment="Right" MarginRight="30" MarginTop="31">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="21" Text="关闭" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="310" SuggestedHeight="530" HorizontalAlignment="Right" MarginRight="28" MarginTop="104" DoNotAcceptEvents="true">
+              <Children>
+                <Widget Sprite="BlankWhiteSquare_9" Color="#282E32FF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="23" Text="③ 调入队" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" MarginLeft="15" MarginRight="10" MarginTop="5" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Left" />
+                <ListPanel DataSource="{TargetSlots}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="43" MarginLeft="8" MarginRight="8" MarginBottom="4" StackLayout.LayoutMethod="VerticalTopToBottom">
+                  <ItemTemplate>
+                    <BFTDeploymentSlot />
+                  </ItemTemplate>
+                </ListPanel>
+              </Children>
+            </Widget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="310" SuggestedHeight="530" MarginLeft="28" MarginTop="104" DoNotAcceptEvents="true">
+              <Children>
+                <Widget Sprite="BlankWhiteSquare_9" Color="#282E32FF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="23" Text="① 来源队" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="35" MarginLeft="15" MarginRight="10" MarginTop="5" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Left" />
+                <ListPanel DataSource="{SourceSlots}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="43" MarginLeft="8" MarginRight="8" MarginBottom="4" StackLayout.LayoutMethod="VerticalTopToBottom">
+                  <ItemTemplate>
+                    <BFTDeploymentSlot />
+                  </ItemTemplate>
+                </ListPanel>
+              </Children>
+            </Widget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="754" SuggestedHeight="530" HorizontalAlignment="Center" MarginTop="104" DoNotAcceptEvents="true">
+              <Children>
+                <Widget Sprite="BlankWhiteSquare_9" Color="#202529FF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="23" Text="② 勾选兵种" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="38" MarginLeft="15" MarginTop="4" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Left" />
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="21" Text="@SourceLabel" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="491" SuggestedHeight="38" MarginLeft="254" MarginTop="4" Brush.FontColor="#E2E6E9FF" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" IsAutoScrolling="false" />
+                <Widget Sprite="BlankWhiteSquare_9" Color="#383B38FF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginLeft="8" MarginRight="23" MarginTop="46" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="兵种" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="284" SuggestedHeight="34" MarginLeft="53" MarginTop="46" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="预设" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="88" SuggestedHeight="34" MarginLeft="338" MarginTop="46" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="实到" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="34" MarginLeft="429" MarginTop="46" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="可调 / 状态" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="151" SuggestedHeight="34" MarginLeft="494" MarginTop="46" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="调拨" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="72" SuggestedHeight="34" MarginLeft="649" MarginTop="46" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="83" MarginBottom="9" MarginLeft="8" MarginRight="8" DoNotAcceptEvents="true">
+                  <Children>
+                    <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="15" ClipRect="TroopClip" InnerPanel="TroopClip\TroopRows" VerticalScrollbar="..\TroopBar\Scrollbar" AutoHideScrollBars="true" MouseScrollAxis="Vertical">
+                      <Children>
+                        <Widget Id="TroopClip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                          <Children>
+                            <ListPanel Id="TroopRows" DataSource="{Troops}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                              <ItemTemplate>
+                                <BFTDeploymentTroop />
+                              </ItemTemplate>
+                            </ListPanel>
+                          </Children>
+                        </Widget>
+                      </Children>
+                    </ScrollablePanel>
+                    <Standard.VerticalScrollbar Id="TroopBar" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" />
+                  </Children>
+                </Widget>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="21" Text="这一队当前没有实到或预设兵种。" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="42" MarginTop="124" IsVisible="@HasNoTroops" />
+              </Children>
+            </Widget>
+            <Widget Sprite="BlankWhiteSquare_9" Color="#2A2E2FFF" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="134" MarginLeft="12" MarginRight="12" MarginTop="646" />
+            <TextWidget Brush="Popup.Button.Text" Brush.FontSize="22" Text="@TransferLabel" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="410" SuggestedHeight="35" MarginLeft="36" MarginTop="658" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Left" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="39" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteSelectAllTroops" MarginLeft="431" MarginTop="657" IsEnabled="@CanSelectAll">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="全部可调" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="39" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteClearTroops" MarginLeft="572" MarginTop="657" IsEnabled="@CanClear">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="清空勾选" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@EditingLabel" WidthSizePolicy="Fixed" SuggestedWidth="422" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="36" MarginTop="700" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" IsAutoScrolling="false" />
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="21" Text="@Status" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1375" SuggestedHeight="30" MarginLeft="36" MarginTop="743" Brush.FontColor="#D5D9DDFF" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" IsAutoScrolling="false" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="39" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteDecrease" MarginLeft="475" MarginTop="700" IsVisible="@CanChooseQuantity" IsEnabled="@CanDecrease">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="26" Text="−" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="39" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteIncrease" MarginLeft="826" MarginTop="700" IsVisible="@CanChooseQuantity" IsEnabled="@CanIncrease">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="24" Text="＋" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="119" SuggestedHeight="39" Brush="Popup.Cancel.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteAll" MarginLeft="885" MarginTop="700" IsVisible="@CanChooseQuantity" IsEnabled="@CanChooseQuantity">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="本行全调" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+            <TextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Brush.FontColor="#B8C9D8FF" Brush.TextHorizontalAlignment="Center" Text="@SingleUnitHint" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="525" SuggestedHeight="39" MarginLeft="475" MarginTop="700" IsVisible="@ShowSingleUnitHint" />
+            <TextWidget Brush="Popup.Button.Text" Brush.FontSize="22" Text="@QuantityLabel" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="176" SuggestedHeight="39" MarginLeft="1013" MarginTop="700" IsVisible="@HasFocusedTroop" Brush.FontColor="#E2E6E9FF" />
+            <SliderWidget Id="BFTDeploymentQuantity" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="26" MarginLeft="549" MarginTop="706" DoNotUpdateHandleSize="true" Filler="Filler" Handle="HandleParent\Handle" IsDiscrete="true" MaxValueInt="@QuantityMax" MinValueInt="1" ValueInt="@Quantity" IsEnabled="@CanChooseQuantity" IsVisible="@CanChooseQuantity" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="25" Sprite="minimal_slider_bed_9" DoNotAcceptEvents="true" />
+                <Widget Id="Filler" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" PositionXOffset="3" UpdateChildrenStates="true" DoNotAcceptEvents="true">
+                  <Children>
+                    <BrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="255" SuggestedHeight="13" VerticalAlignment="Center" Brush="OrderOfBattle.FormationClass.Slider.Fill" DoNotAcceptEvents="true" />
+                  </Children>
+                </Widget>
+                <Widget Id="HandleParent" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" DoNotAcceptEvents="true">
+                  <Children>
+                    <ImageWidget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="11" SuggestedHeight="27" Brush="OrderOfBattle.Slider.SliderHandle" />
+                  </Children>
+                </Widget>
+              </Children>
+            </SliderWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="234" SuggestedHeight="48" Brush="Popup.Done.Button.NineGrid" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteApply" HorizontalAlignment="Right" MarginRight="30" MarginTop="653" IsEnabled="@CanApply">
+              <Children>
+                <TextWidget Brush="Popup.Button.Text" Brush.FontSize="23" Text="确认本场调拨" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </BrushWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

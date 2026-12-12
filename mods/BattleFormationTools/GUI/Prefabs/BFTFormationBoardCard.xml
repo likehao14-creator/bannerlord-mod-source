@@ -1,0 +1,13 @@
+<Prefab>
+  <Window>
+    <ButtonWidget Id="BFTeamCard" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="62" MarginRight="8" Brush="Popup.SelectionElement.Tuple" ButtonType="Radio" IsSelected="@IsSelected" DoNotPassEventsToChildren="true" ClipContents="true" Command.Click="ExecuteSelect">
+      <Children>
+        <Widget Sprite="BlankWhiteSquare_9" Color="#E7CA89FF" WidthSizePolicy="Fixed" SuggestedWidth="3" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="4" VerticalAlignment="Center" IsVisible="@IsSelected" DoNotAcceptEvents="true" />
+        <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="62" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginLeft="10" MarginTop="2" Brush="Popup.Button.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Left" Brush.FontColor="#F4D995FF" Text="@Number" DoNotAcceptEvents="true" />
+        <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="52" HeightSizePolicy="Fixed" SuggestedHeight="22" MarginLeft="64" MarginTop="5" Brush="Popup.Button.Text" Brush.FontSize="14" Brush.TextHorizontalAlignment="Center" Brush.FontColor="#8FD4B6FF" Text="@RuleTag" IsVisible="@HasRuleTag" DoNotAcceptEvents="true" />
+        <TextWidget WidthSizePolicy="Fixed" SuggestedWidth="56" HeightSizePolicy="Fixed" SuggestedHeight="28" HorizontalAlignment="Right" MarginRight="8" MarginTop="2" Brush="Popup.Button.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Right" Text="@Total" DoNotAcceptEvents="true" />
+        <ScrollingTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginLeft="10" MarginRight="8" MarginTop="30" Brush="Popup.Button.Text" Brush.FontSize="17" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" Text="@Name" DoNotAcceptEvents="true" ScrollOnHoverWidget=".." IsAutoScrolling="false" />
+      </Children>
+    </ButtonWidget>
+  </Window>
+</Prefab>

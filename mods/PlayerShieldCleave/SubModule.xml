@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="突破格挡" />
+  <Id value="PlayerShieldCleave" />
+  <Version value="v0.2.2" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2.248" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v5.12.3" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="突破格挡" />
+      <DLLName value="PlayerShieldCleave.dll" />
+      <SubModuleClassType value="PlayerShieldCleave.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

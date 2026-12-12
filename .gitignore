@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/Environment.props
+**/Settings.local.json
+mods/FiefAdministration157/
+mods/**/打包配置.json
+mods/**/.gitignore
+**/logs/
+**/Logs/
+*.user
+*.suo
+*.log
+*.pdb
+*.dll
+*.exe
+*.zip
+*.7z

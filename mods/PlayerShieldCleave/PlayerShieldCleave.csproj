@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>PlayerShieldCleave</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\Win64_Shipping_Client</OutputPath>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <Import Project="Environment.props" Condition="Exists('Environment.props')" />
+  <Target Name="RequireGameDir" BeforeTargets="ResolveReferences" Condition="'$(GameDir)' == ''">
+    <Error Text="请在 Environment.props 设置 GameDir，或显式传入 -p:GameDir=游戏目录。" />
+  </Target>
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="TaleWorlds.Core" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Core.dll" Private="false" />
+    <Reference Include="TaleWorlds.CampaignSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.CampaignSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.ObjectSystem" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.ObjectSystem.dll" Private="false" />
+    <Reference Include="TaleWorlds.Library" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Library.dll" Private="false" />
+    <Reference Include="TaleWorlds.MountAndBlade" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.MountAndBlade.dll" Private="false" />
+    <Reference Include="TaleWorlds.DotNet" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.DotNet.dll" Private="false" />
+    <Reference Include="TaleWorlds.Engine" HintPath="$(GameDir)/bin/Win64_Shipping_Client/TaleWorlds.Engine.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameDir)/Modules/Bannerlord.Harmony/bin/Win64_Shipping_Client/0Harmony.dll" Private="false" />
+    <Reference Include="MCMv5" HintPath="$(GameDir)/Modules/Bannerlord.MBOptionScreen/bin/Win64_Shipping_Client/MCMv5.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="AF 玩家输入扩写" />
+  <Id value="AFPlayerInputExpander" />
+  <Version value="v1.0.7" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <Official value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.4.8" />
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.4.8" />
+    <DependedModule Id="Sandbox" DependentVersion="v1.4.8" />
+    <DependedModule Id="StoryMode" DependentVersion="v1.4.8" Optional="true" />
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2" />
+    <DependedModule Id="Bannerlord.MBOptionScreen" DependentVersion="v5.12.3" />
+    <DependedModule Id="AnimusForge" Optional="true" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="AFPlayerInputExpander" />
+      <DLLName value="AFPlayerInputExpander.dll" />
+      <SubModuleClassType value="AFPlayerInputExpander.SubModule" />
+      <Tags />
+    </SubModule>
+  </SubModules>
+</Module>

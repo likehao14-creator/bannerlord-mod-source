@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Workshop Warehouse Fix" />
+  <Id value="WorkshopWarehouseFix" />
+  <Version value="v1.0.0" />
+  <ModuleType value="Community" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="WorkshopWarehouseFix" />
+      <DLLName value="WorkshopWarehouseFix.dll" />
+      <SubModuleClassType value="WorkshopWarehouseFix.SubModule" />
+    </SubModule>
+  </SubModules>
+</Module>

@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="RequireBannerlordGameDir" BeforeTargets="ResolveReferences" Condition="'$(GameDir)' == '' and '$(BannerlordDir)' == ''">
+    <Error Text="Set BANNERLORD_GAME_DIR or pass -p:GameDir=path-to-Bannerlord before building." />
+  </Target>
+</Project>

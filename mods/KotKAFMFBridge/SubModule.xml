@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="女兵 AF 婚育桥接" />
+  <Id value="KotKAFMFBridge" />
+  <Version value="v0.1.0" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="KotK_Core" />
+    <DependedModule Id="AnimusForge" />
+    <DependedModule Id="MarriageFertility" />
+    <DependedModule Id="CrossModBridgeHub" Optional="true" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Native" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="SandBoxCore" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="Sandbox" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="KotK_Core" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="AnimusForge" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="MarriageFertility" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="CrossModBridgeHub" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="女兵 AF 婚育桥接" />
+      <DLLName value="KotKAFMFBridge.dll" />
+      <SubModuleClassType value="KotKAFMFBridge.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

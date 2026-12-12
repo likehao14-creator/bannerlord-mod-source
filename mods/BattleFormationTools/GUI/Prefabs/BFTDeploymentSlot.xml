@@ -1,0 +1,16 @@
+<Prefab>
+  <Window>
+    <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="55" MarginBottom="4" Brush="Popup.SelectionElement.Tuple" ButtonType="ClickOnly" IsSelected="@IsSelected" IsEnabled="@Available" Command.Click="ExecuteChoose" DoNotPassEventsToChildren="true" UpdateChildrenStates="true">
+      <Children>
+        <Widget Sprite="BlankWhiteSquare_9" Color="#E7CA89FF" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="34" MarginLeft="8" VerticalAlignment="Center" IsVisible="@IsSelected" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="178" SuggestedHeight="25" MarginLeft="18" MarginTop="5" ClipContents="true" DoNotAcceptEvents="true">
+          <Children>
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@Label" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" IsAutoScrolling="false" ScrollOnHoverWidget="../.." />
+          </Children>
+        </Widget>
+        <TextWidget Brush="Popup.Button.Text" Brush.FontSize="18" Text="@Actual" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="70" SuggestedHeight="25" HorizontalAlignment="Right" MarginRight="14" MarginTop="5" Brush.FontColor="#F1D592FF" Brush.TextHorizontalAlignment="Right" />
+        <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="16" Text="@Composition" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" MarginTop="29" MarginLeft="18" MarginRight="14" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontColor="#DBDEE0FF" IsAutoScrolling="false" ScrollOnHoverWidget=".." />
+      </Children>
+    </ButtonWidget>
+  </Window>
+</Prefab>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="坤坤·标枪骑兵批量分类" />
+  <Id value="KunKunJavelinCavalry" />
+  <Version value="v0.1.0" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="KunKunEditor" DependentVersion="v1.2.1" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="坤坤·标枪骑兵批量分类" />
+      <DLLName value="KunKunJavelinCavalry.dll" />
+      <SubModuleClassType value="KunKunJavelinCavalry.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

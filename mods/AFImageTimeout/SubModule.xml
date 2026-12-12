@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="AF 生图等待 5 分钟" />
+  <Id value="AFImageTimeout" />
+  <Version value="v0.1.0" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2.248" />
+    <DependedModule Id="AnimusForge" DependentVersion="v1.9.5" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="AF 生图等待 5 分钟" />
+      <DLLName value="AFImageTimeout.dll" />
+      <SubModuleClassType value="AFImageTimeout.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

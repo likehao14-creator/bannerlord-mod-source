@@ -1,0 +1,27 @@
+# AF 玩家输入扩写（AFPlayerInputExpander） v1.0.7
+
+在 AnimusForge NPC 对话输入框中，将玩家写下的简短内容扩写成可直接发送的第一人称发言。由玩家配置的模型生成文本，可选加入 AF 世界书、对话对象设定和近期对话历史。
+
+## 前置
+
+- Bannerlord 1.4.8
+- AnimusForge 1.9.x
+- Bannerlord.Harmony 2.4.2 或更高版本
+- Bannerlord.MBOptionScreen / MCM 5.12.3 或更高版本
+- 一个 OpenAI 兼容的文本生成接口
+
+## 使用
+
+把模组目录放入游戏的 `Modules/` 并启用，建议放在 AnimusForge 之后。进入 NPC 对话，在输入框写下草稿并按设置的扩写热键；检查结果后再发送。
+
+第一次使用时，在本模组的 MCM 页面填写服务地址、API Key 和模型名。密钥只在游戏本机设置中填写，不要放进源码仓库。需要时可从设置页面获取模型列表并测试连接。
+
+输出默认采用第一人称动作与对白格式。可以调节长度、风格、世界书/人设/历史上下文和扩写超时。对话上下文会发送到配置的服务提供方。
+
+## 构建
+
+```powershell
+dotnet build .\mods\AFPlayerInputExpander\AFPlayerInputExpander.csproj -c Release -p:GameDir="D:\Games\Mount & Blade II Bannerlord"
+```
+
+构建依赖 Bannerlord、Harmony、MCM 与对应版本的 AnimusForge 程序集。请在 `SubModule.xml` 中声明的前置模组之后启用。

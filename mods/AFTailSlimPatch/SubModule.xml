@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="AF 对话缓存优化" />
+  <Id value="AFTailSlimPatch" />
+  <Version value="v0.1.1" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2.248" />
+    <DependedModule Id="AnimusForge" DependentVersion="v1.9.5" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="Bannerlord.Harmony" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="AnimusForge" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="AFStatusLite" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="AF 对话缓存优化" />
+      <DLLName value="AFTailSlimPatch.dll" />
+      <SubModuleClassType value="AFTailSlimPatch.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

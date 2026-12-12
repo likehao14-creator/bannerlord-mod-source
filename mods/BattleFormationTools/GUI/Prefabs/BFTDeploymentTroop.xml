@@ -1,0 +1,26 @@
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52" MarginBottom="3">
+      <Children>
+        <Widget Sprite="BlankWhiteSquare_9" Color="#292F34FF" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" />
+        <Widget Sprite="BlankWhiteSquare_9" Color="#4B3F29FF" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" IsVisible="@IsSelected" />
+        <Widget Sprite="BlankWhiteSquare_9" Color="#D1A550FF" WidthSizePolicy="Fixed" SuggestedWidth="3" HeightSizePolicy="Fixed" SuggestedHeight="31" MarginLeft="1" VerticalAlignment="Center" DoNotAcceptEvents="true" IsVisible="@IsFocused" />
+        <ButtonWidget WidthSizePolicy="Fixed" SuggestedWidth="29" HeightSizePolicy="Fixed" SuggestedHeight="29" MarginLeft="8" VerticalAlignment="Center" Brush="SPOptions.Checkbox.Empty.Button" ButtonType="ClickOnly" IsVisible="@CanSelect" IsSelected="@IsSelected" Command.Click="ExecuteToggle" DoNotPassEventsToChildren="true">
+          <Children>
+            <ImageWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SPOptions.Checkbox.Full.Button" IsVisible="@IsSelected" DoNotAcceptEvents="true" />
+          </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="284" MarginLeft="45" ButtonType="ClickOnly" IsEnabled="@CanSelect" Command.Click="ExecuteEdit" DoNotPassEventsToChildren="true">
+          <Children>
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="20" Text="@Name" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25" MarginTop="3" ScrollOnHoverWidget=".." IsAutoScrolling="false" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" />
+            <ScrollingTextWidget Brush="Popup.Button.Text" Brush.FontSize="16" Brush.FontColor="#E6C586FF" Text="@GearLabels" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" MarginTop="27" ScrollOnHoverWidget=".." IsAutoScrolling="false" Brush.TextHorizontalAlignment="Left" DefaultTextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" />
+          </Children>
+        </ButtonWidget>
+        <TextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@Plan" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="88" HeightSizePolicy="StretchToParent" MarginLeft="330" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Brush.FontColor="#E2E6E9FF" />
+        <TextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@Actual" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="62" HeightSizePolicy="StretchToParent" MarginLeft="421" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Brush.FontColor="#E2E6E9FF" />
+        <TextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@Available" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="151" HeightSizePolicy="StretchToParent" MarginLeft="486" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Brush.FontColor="#E2E6E9FF" />
+        <TextWidget Brush="Popup.Button.Text" Brush.FontSize="19" Text="@RequestedText" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="72" HeightSizePolicy="StretchToParent" MarginLeft="641" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Brush.FontColor="#F1D592FF" />
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

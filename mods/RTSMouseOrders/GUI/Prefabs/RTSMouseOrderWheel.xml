@@ -1,0 +1,38 @@
+<Prefab>
+  <Window>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <!-- A click behind the wheel closes it and stays on this UI layer. -->
+        <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.Click="ExecuteCancel" />
+        <CircleActionSelectorWidget DoNotAcceptEvents="true" IsCircularInputDisabled="true" DataSource="{Slots}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="460" SuggestedHeight="460" HorizontalAlignment="Center" VerticalAlignment="Center" DistanceFromCenterModifier="174" Sprite="General\RadialMenu\radial_menu_bg" Color="#000000CC">
+          <ItemTemplate>
+            <ButtonWidget Command.Click="ExecuteSelect" Command.HoverBegin="ExecuteHoverBegin" Command.HoverEnd="ExecuteHoverEnd" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="122" SuggestedHeight="84" HorizontalAlignment="Center" VerticalAlignment="Center">
+              <Children>
+                <!-- Dim gold glow: a category that holds an active order. Steady gold glow: the order is active now. -->
+                <Widget IsVisible="@IsPartial" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="62" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="-5" Sprite="General\RadialMenu\radial_menu_item_glow" Color="#FEC15766" />
+                <Widget IsVisible="@IsActive" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="62" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="-5" Sprite="General\RadialMenu\radial_menu_item_glow" Color="#FEC157FF" />
+                <ImageWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="52" HorizontalAlignment="Center" VerticalAlignment="Top" Brush="Order.Item.Background" />
+                <Widget IsVisible="@Highlighted" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="62" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="-5" Sprite="General\RadialMenu\radial_menu_item_glow" Color="#FFFFFFFF" />
+                <IconBrushWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" HorizontalAlignment="Center" VerticalAlignment="Top" PositionYOffset="3" Brush="Order.Icon" IconBrush="Order.Icons.Round" IconID="@Icon" IsSelected="@Highlighted" />
+                <!-- Dark plate keeps the label readable over snow and sand. -->
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="122" SuggestedHeight="28" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#000000B0" />
+                <Widget IsVisible="@Highlighted" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="122" SuggestedHeight="28" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#6B4E1FE0" />
+                <ScrollingTextWidget Text="@Text" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="118" SuggestedHeight="28" HorizontalAlignment="Center" VerticalAlignment="Bottom" Brush="Order.Item.ShortcutText" DefaultTextHorizontalAlignment="Center" IsAutoScrolling="false" ScrollOnHoverWidget=".." DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+          </ItemTemplate>
+        </CircleActionSelectorWidget>
+        <!-- Hub: title, selected teams, hint. -->
+        <ScrollingTextWidget DoNotAcceptEvents="true" Text="@Caption" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-52" Brush="Order.CameraToggle.DescriptionText.Radial" DefaultTextHorizontalAlignment="Center" IsAutoScrolling="true" />
+        <ScrollingTextWidget DoNotAcceptEvents="true" Text="@SelectedInfo" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="28" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-18" Brush="Order.Item.ShortcutText" DefaultTextHorizontalAlignment="Center" IsAutoScrolling="true" />
+        <TextWidget DoNotAcceptEvents="true" Text="@Hint" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="24" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="14" Brush="Order.Item.DescriptionText.Radial" />
+        <ButtonWidget IsVisible="@CanGoBack" Command.Click="ExecuteBack" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="62">
+          <Children>
+            <ImageWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Order.Item.Background" />
+            <TextWidget Text="返回" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Order.CameraToggle.DescriptionText.Radial" />
+          </Children>
+        </ButtonWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

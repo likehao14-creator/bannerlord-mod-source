@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Quick Siege" />
+  <Id value="QuickSiege" />
+  <Version value="v1.1.0" />
+  <ModuleType value="Community" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="QuickSiege" />
+      <DLLName value="QuickSiege.dll" />
+      <SubModuleClassType value="QuickSiege.SubModule" />
+    </SubModule>
+  </SubModules>
+</Module>

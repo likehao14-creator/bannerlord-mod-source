@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == '' and '$(BANNERLORD_GAME_DIR)' != ''">$(BANNERLORD_GAME_DIR)</GameDir>
+    <BannerlordDir Condition="'$(BannerlordDir)' == '' and '$(GameDir)' != ''">$(GameDir)</BannerlordDir>
+    <GameBin Condition="'$(GameBin)' == '' and '$(BannerlordDir)' != ''">$(BannerlordDir)\bin\Win64_Shipping_Client</GameBin>
+    <HarmonyDir Condition="'$(HarmonyDir)' == '' and '$(BannerlordDir)' != ''">$(BannerlordDir)\Modules\Bannerlord.Harmony\bin\Win64_Shipping_Client</HarmonyDir>
+  </PropertyGroup>
+</Project>

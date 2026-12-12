@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../strings.xsd" type="string">
+  <tags><tag language="简体中文" /></tags>
+  <strings>
+    <string id="AFSceneListen_State" text="倾听" />
+    <string id="AFSceneListen_ThoughtState" text="心声" />
+    <string id="AFSceneListen_ThoughtLabel" text="心声" />
+    <string id="AFSceneListen_ThoughtFailed" text="本轮有心声未能生成，详情见 AF 日志。" />
+    <string id="AFSceneListen_Instructions" text="点名片 = 选为对话对象 · 点印章 = 参与 / 倾听 / 心声 / 屏蔽 / 锁定" />
+    <string id="AFSceneListen_Incompatible" text="AF 喊话·倾听需要 AnimusForge 1.9.5，未启用倾听和心声功能。" />
+  </strings>
+</base>

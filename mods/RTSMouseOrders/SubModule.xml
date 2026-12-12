@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="RTS 鼠标指挥轮盘" />
+  <Id value="RTSMouseOrders" />
+  <Version value="v0.1.6" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.5.7" />
+    <DependedModule Id="Bannerlord.Harmony" DependentVersion="v2.4.2.248" />
+    <DependedModule Id="RTSCamera" DependentVersion="v5.5.5" />
+    <DependedModule Id="RTSCamera.CommandSystem" DependentVersion="v5.5.5" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="RTS 鼠标指挥轮盘" />
+      <DLLName value="RTSMouseOrders.dll" />
+      <SubModuleClassType value="RTSMouseOrders.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+        <Tag key="IsNoRenderModeElement" value="false" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>
