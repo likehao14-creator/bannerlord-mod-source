@@ -1,0 +1,3 @@
+interface:
+  display_name: "骑砍2 MOD 静态兼容性审计"
+  short_description: "审查成套 MOD 组合，维护模块画像、交互矩阵及兼容性增量报告"

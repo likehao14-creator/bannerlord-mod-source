@@ -1,0 +1,5 @@
+interface:
+  display_name: "骑砍 Mod 开发"
+  short_description: "按玩家操作与实际游戏版本完成开发、查错和交付"
+policy:
+  allow_implicit_invocation: true
